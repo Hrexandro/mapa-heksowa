@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mapa heksowa</title><link rel="stylesheet" href="style.css"></head>
+<body data-mode="player">
+<header><div><h1 id="title">Mapa heksowa</h1><small id="subtitle">Mapa odkrytych ziem · kronika wypraw</small></div><div id="status" role="status" aria-live="polite"></div></header>
+<main><section class="map-panel" aria-label="Mapa heksowa"><div class="toolbar"><button id="zoom-in" title="Przybliż" aria-label="Przybliż">＋</button><button id="zoom-out" title="Oddal" aria-label="Oddal">−</button><button id="fit">Cała mapa</button><button id="focus">Odkryte ziemie</button><span class="hint">Przeciągnij, aby przesunąć · kliknij heks</span></div><svg id="map" xmlns="http://www.w3.org/2000/svg" aria-label="Interaktywna siatka heksowa"></svg><div class="legend" id="legend"></div></section><aside id="details" aria-label="Informacje o heksie"></aside></main>
+<div class="editor-controls" id="editor-controls" hidden><label>Kolumny <input id="cols" type="number" min="1" max="60"></label><label>Wiersze <input id="rows" type="number" min="1" max="60"></label><button id="resize">Zmień rozmiar</button><button id="clear">Wyczyść mapę</button><button id="import">Wczytaj map.js / JSON</button><input id="file-input" type="file" accept=".js,.json"><button id="export" class="primary">Pobierz map.js</button></div>
+<script src="map.js"></script><script src="app.js"></script></body></html>
