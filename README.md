@@ -19,12 +19,6 @@ Jeżeli edytor był otwarty podczas podmiany pliku, odśwież go przed kolejną 
 
 **Uwaga:** zmniejszenie wymiarów mapy usuwa odkryte heksy znajdujące się poza nowymi granicami. Wyczyść mapę tylko wtedy, gdy chcesz usunąć wszystkie odkryte heksy. Warto zachować kopię `map.js` przed takimi zmianami.
 
-## Zmiana tytułu mapy
-
-Aby nadać mapie własną nazwę, zmień wartość `title` w pliku `docs/map.js` i odśwież edytor oraz widok graczy. Tytuł nagłówka i karty przeglądarki zostanie zaktualizowany automatycznie, a kolejny eksport zachowa tę nazwę.
-
-Heksy mają płaskie górne krawędzie. Co druga kolumna jest przesunięta o pół wysokości heksu. Współrzędne na ekranie są numerowane od 01.01 (kolumna.wiersz), a w danych od 0,0.
-
 ## Publikacja na GitHub Pages
 
 Jeśli chcesz udostępnić własną mapę graczom, utwórz osobne publiczne repozytorium na GitHubie. Wgraj folder `docs` wraz z jego zawartością oraz plik `LICENSE` do katalogu głównego repozytorium. Edytor pozostaw lokalnie; gracze go nie potrzebują. Jeśli natomiast udostępniasz samo narzędzie do tworzenia map, zachowaj wszystkie pliki projektu, w tym edytor, README i licencję.
